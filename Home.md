@@ -2,10 +2,6 @@
 title: "Analyse statistique, Etude FISSA"
 author: "Niamke NGUESSAN"
 date: "2023-09-01"
-output: 
-  html_document: default
-  pdf_document: default
-  
 ---
 
 ```{r setup, include=FALSE}
